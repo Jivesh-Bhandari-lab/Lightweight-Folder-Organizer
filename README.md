@@ -1,9 +1,6 @@
-# Lightweight-Folder-Organizer
-A lightweight Python automation script that automatically sorts and organizes messy Downloads folders by file extension using built-in libraries.
+# 📂 Lightweight Folder Organizer
 
-# 📂 Automated Downloads Organizer
-
-A simple, zero-dependency Python automation script that scans your `Downloads` folder and automatically sorts files into categorized subfolders (`Images`, `Documents`, `Installers`, etc.) based on their file extensions.
+A simple, zero-dependency Python automation script that scans your `Downloads` folder and automatically sorts files into categorized subfolders (`Images`, `Documents`, `Installers`, etc.) based on their file extensions using built-in libraries.
 
 ## ✨ Features
 * **Zero External Dependencies:** Uses only Python's built-in `pathlib` and `shutil` modules.
@@ -16,30 +13,31 @@ A simple, zero-dependency Python automation script that scans your `Downloads` f
 
 ## 🚀 How to Use
 
-1. **Clone the repository** (or download `organizer.py`):
+1. **Clone the repository** (or download `organizer1.py`):
    ```bash
    git clone https://github.com
-   cd your-repo-name
+   cd Lightweight-Folder-Organizer
    ```
 
 2. **Run the script:**
    * **Windows:**
      ```bash
-     python organizer.py
+     python organizer1.py
      ```
    * **macOS / Linux:**
      ```bash
-     python3 organizer.py
+     python3 organizer1.py
      ```
 
 ## ⚙️ Customization
-You can easily add or modify file categories by editing the `file_types` dictionary in `organizer.py`:
+You can easily add or modify file categories by editing the `file_types` dictionary in `organizer1.py`:
+
 
 ## ⏱️ Automate It (Optional)
 * **Windows:** Schedule the script to run daily using **Task Scheduler**.
 * **macOS / Linux:** Add a cron job via `crontab -e`:
   ```bash
-  0 20 * * * /usr/bin/python3 /path/to/organizer.py
+  0 20 * * * /usr/bin/python3 /path/to/organizer1.py
   ```
 
 ## 📄 License
