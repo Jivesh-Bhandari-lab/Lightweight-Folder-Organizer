@@ -5,9 +5,8 @@ target_folder=Path.home()/"Downloads"
 
 file_types={
     "Images": [".jpg",".png",".webp",".jpeg",".gif"],
-    "Documents": [".pdf",".csv",".docx",".xlsv",".txt"],
+    "Documents": [".pdf",".csv",".docx",".xlsv",".txt",".pptx",".html","odt"],
     "Installers": [".exe",".msi",".dmg",".zip"],
-    "Documents":[".pptx",".html","odt"],
     "Media":[".mp4","mp3"]
 }
 
