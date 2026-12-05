@@ -15,7 +15,7 @@ A simple, zero-dependency Python automation script that scans your `Downloads` f
 
 1. **Clone the repository** (or download `organizer1.py`):
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Jivesh-Bhandari-lab/Lightweight-Folder-Organizer
    cd Lightweight-Folder-Organizer
    ```
 
