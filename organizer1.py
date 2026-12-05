@@ -1,7 +1,7 @@
 from pathlib import Path
 import shutil
 
-f=input("Enter the name of folder to organizeL-")
+f=input("Enter the name of folder to organize:-")
 folder=str(f)
 
 target_folder=Path.home()/folder
