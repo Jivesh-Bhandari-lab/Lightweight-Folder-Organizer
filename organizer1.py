@@ -1,7 +1,10 @@
 from pathlib import Path
 import shutil
 
-target_folder=Path.home()/"Downloads"
+f=input("Enter the name of folder to organizeL-")
+folder=str(f)
+
+target_folder=Path.home()/folder
 
 file_types={
     "Images": [".jpg",".png",".webp",".jpeg",".gif"],
